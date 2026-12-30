@@ -1,0 +1,22 @@
+FI=>a interface have only one abstract class and multiples  static methods  /Default methods/private static methods/ private methods.
+                example
+                interface I1{       
+                abstract void m1();                  | all allow
+                default void m2(){}
+                static void m3(){}
+                private static void m4(){}
+                private void m5(){}
+                }
+  why FI
+ ---enable functional programming  
+ ---use to define LE
+ TWO WAY TO CREATE FI? 
+ --------1  interface I1{       
+                abstract void m1();   
+                }
+                
+ ----------2    @Functional Interface
+                interface I1{       
+                abstract void m1();   
+                }
+                  
